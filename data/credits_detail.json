@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 06:31",
+ "updated": "2026-11-30 06:44",
  "accounts": [
   {
    "name": "轻井泽",
@@ -23,13 +23,6 @@
      "used": null,
      "end_time": 1796054399,
      "start_time": 1793462400
-    },
-    {
-     "name": "checkin_20261030_992206949191114",
-     "limit": 100,
-     "used": null,
-     "end_time": 1795986893,
-     "start_time": 1793308493
     },
     {
      "name": "checkin_20261031_992206949191114",
@@ -233,6 +226,13 @@
      "used": null,
      "end_time": 1798583491,
      "start_time": 1795905091
+    },
+    {
+     "name": "checkin_20261130_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1798670672,
+     "start_time": 1795992272
     }
    ]
   }
