@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-02 21:58",
+ "updated": "2026-12-04 02:18",
  "accounts": [
   {
    "name": "轻井泽",
    "usage_summary": {
     "consumed_amount": 0,
     "consumption_ratio": 0,
-    "total_amount": 3500
+    "total_amount": 3600
    },
-   "balance": 3500.0,
+   "balance": 3600.0,
    "packs": [
     {
      "name": "free_utc202612_992206949191114",
@@ -23,13 +23,6 @@
      "used": null,
      "end_time": 1798732799,
      "start_time": 1796054400
-    },
-    {
-     "name": "checkin_20261102_992206949191114",
-     "limit": 100,
-     "used": null,
-     "end_time": 1796243836,
-     "start_time": 1793565436
     },
     {
      "name": "checkin_20261103_992206949191114",
@@ -233,6 +226,20 @@
      "used": null,
      "end_time": 1798890153,
      "start_time": 1796211753
+    },
+    {
+     "name": "checkin_20261203_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1798944197,
+     "start_time": 1796265797
+    },
+    {
+     "name": "checkin_20261204_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1799000333,
+     "start_time": 1796321933
     }
    ]
   }
