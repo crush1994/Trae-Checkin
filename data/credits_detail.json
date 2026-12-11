@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 22:28",
+ "updated": "2026-12-11 16:06",
  "accounts": [
   {
    "name": "星期五",
@@ -23,13 +23,6 @@
      "used": null,
      "end_time": 1798732799,
      "start_time": 1796054400
-    },
-    {
-     "name": "checkin_20261110_992206949191114",
-     "limit": 100,
-     "used": null,
-     "end_time": 1796954811,
-     "start_time": 1794276411
     },
     {
      "name": "checkin_20261111_992206949191114",
@@ -226,6 +219,13 @@
      "used": null,
      "end_time": 1799591067,
      "start_time": 1796912667
+    },
+    {
+     "name": "checkin_20261211_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1799647241,
+     "start_time": 1796968841
     }
    ]
   }
