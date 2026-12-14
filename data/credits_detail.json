@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-13 14:30",
+ "updated": "2026-12-14 14:33",
  "accounts": [
   {
    "name": "星期五",
    "usage_summary": {
     "consumed_amount": 0,
     "consumption_ratio": 0,
-    "total_amount": 3400
+    "total_amount": 3350
    },
-   "balance": 3400.0,
+   "balance": 3350.0,
    "packs": [
     {
      "name": "free_utc202612_992206949191114",
@@ -23,13 +23,6 @@
      "used": null,
      "end_time": 1798732799,
      "start_time": 1796054400
-    },
-    {
-     "name": "checkin_20261113_992206949191114",
-     "limit": 100,
-     "used": null,
-     "end_time": 1797200343,
-     "start_time": 1794521943
     },
     {
      "name": "checkin_20261114_992206949191114",
@@ -226,6 +219,13 @@
      "used": null,
      "end_time": 1799821845,
      "start_time": 1797143445
+    },
+    {
+     "name": "checkin_20261214_992206949191114",
+     "limit": 50,
+     "used": null,
+     "end_time": 1799906599,
+     "start_time": 1797228199
     }
    ]
   }
