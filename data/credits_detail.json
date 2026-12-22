@@ -1,11 +1,219 @@
 {
- "updated": "2026-12-22 07:08",
+ "updated": "2026-12-22 19:46",
  "accounts": [
   {
    "name": "星期五",
-   "usage_summary": {},
-   "balance": 0.0,
-   "packs": []
+   "usage_summary": {
+    "consumed_amount": 0,
+    "consumption_ratio": 0,
+    "total_amount": 2850
+   },
+   "balance": 2850.0,
+   "packs": [
+    {
+     "name": "free_utc202612_992206949191114",
+     "limit": null,
+     "used": null,
+     "end_time": 1798732799,
+     "start_time": 1796054400
+    },
+    {
+     "name": "monthly_bonus_202612_992206949191114",
+     "limit": 500,
+     "used": null,
+     "end_time": 1798732799,
+     "start_time": 1796054400
+    },
+    {
+     "name": "checkin_20261122_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1797975803,
+     "start_time": 1795297403
+    },
+    {
+     "name": "checkin_20261123_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1798062873,
+     "start_time": 1795384473
+    },
+    {
+     "name": "checkin_20261124_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1798167589,
+     "start_time": 1795489189
+    },
+    {
+     "name": "checkin_20261125_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1798246436,
+     "start_time": 1795568036
+    },
+    {
+     "name": "checkin_20261126_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1798331514,
+     "start_time": 1795653114
+    },
+    {
+     "name": "checkin_20261127_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1798418457,
+     "start_time": 1795740057
+    },
+    {
+     "name": "checkin_20261128_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1798502858,
+     "start_time": 1795824458
+    },
+    {
+     "name": "checkin_20261129_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1798583491,
+     "start_time": 1795905091
+    },
+    {
+     "name": "checkin_20261130_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1798670672,
+     "start_time": 1795992272
+    },
+    {
+     "name": "checkin_20261201_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1798787019,
+     "start_time": 1796108619
+    },
+    {
+     "name": "checkin_20261202_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1798890153,
+     "start_time": 1796211753
+    },
+    {
+     "name": "checkin_20261203_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1798944197,
+     "start_time": 1796265797
+    },
+    {
+     "name": "checkin_20261204_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1799000333,
+     "start_time": 1796321933
+    },
+    {
+     "name": "checkin_20261205_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1799104899,
+     "start_time": 1796426499
+    },
+    {
+     "name": "checkin_20261206_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1799189052,
+     "start_time": 1796510652
+    },
+    {
+     "name": "checkin_20261207_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1799275805,
+     "start_time": 1796597405
+    },
+    {
+     "name": "checkin_20261210_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1799591067,
+     "start_time": 1796912667
+    },
+    {
+     "name": "checkin_20261211_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1799647241,
+     "start_time": 1796968841
+    },
+    {
+     "name": "checkin_20261212_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1799741875,
+     "start_time": 1797063475
+    },
+    {
+     "name": "checkin_20261213_992206949191114",
+     "limit": 100,
+     "used": null,
+     "end_time": 1799821845,
+     "start_time": 1797143445
+    },
+    {
+     "name": "checkin_20261214_992206949191114",
+     "limit": 50,
+     "used": null,
+     "end_time": 1799906599,
+     "start_time": 1797228199
+    },
+    {
+     "name": "checkin_20261215_992206949191114",
+     "limit": 50,
+     "used": null,
+     "end_time": 1799992822,
+     "start_time": 1797314422
+    },
+    {
+     "name": "checkin_20261216_992206949191114",
+     "limit": 50,
+     "used": null,
+     "end_time": 1800079906,
+     "start_time": 1797401506
+    },
+    {
+     "name": "checkin_20261217_992206949191114",
+     "limit": 50,
+     "used": null,
+     "end_time": 1800140909,
+     "start_time": 1797462509
+    },
+    {
+     "name": "checkin_20261218_992206949191114",
+     "limit": 50,
+     "used": null,
+     "end_time": 1800218348,
+     "start_time": 1797539948
+    },
+    {
+     "name": "checkin_20261219_992206949191114",
+     "limit": 50,
+     "used": null,
+     "end_time": 1800304715,
+     "start_time": 1797626315
+    },
+    {
+     "name": "checkin_20261222_992206949191114",
+     "limit": 50,
+     "used": null,
+     "end_time": 1800618099,
+     "start_time": 1797939699
+    }
+   ]
   }
  ]
 }
